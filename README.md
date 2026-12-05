@@ -8,6 +8,11 @@ Official code release for **[Energy-Guided Flow Matching (EG-FM)](https://arxiv.
 
 EG-FM constructs the moving endpoint, its endpoint velocity, the training state, and the exact velocity target during training.
 
+## News
+
+- **Accepted at AAAI27 (13.2% acceptance rate).**
+
+
 ## Energy-Guided Flow Matching
 
 ![EG-FM framework overview](assets/method-overview.png)
